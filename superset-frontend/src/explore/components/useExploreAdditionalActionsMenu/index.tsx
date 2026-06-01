@@ -320,7 +320,7 @@ export const useExploreAdditionalActionsMenu = (
     try {
       const subject = t('Superset Chart');
       if (!latestQueryFormData?.datasource) {
-        throw new Error('No datasource available');
+        throw new Error(t('No datasource available'));
       }
       const result = await getChartPermalink(
         latestQueryFormData as Pick<QueryFormData, 'datasource'>,
@@ -328,7 +328,7 @@ export const useExploreAdditionalActionsMenu = (
         permalinkChartState,
       );
       if (!result?.url) {
-        throw new Error('Failed to generate permalink');
+        throw new Error(t('Failed to generate permalink'));
       }
       const body = encodeURIComponent(
         t('%s%s', 'Check out this chart: ', result.url),
@@ -450,7 +450,7 @@ export const useExploreAdditionalActionsMenu = (
   const copyLink = useCallback(async () => {
     try {
       if (!latestQueryFormData?.datasource) {
-        throw new Error('No datasource available');
+        throw new Error(t('No datasource available'));
       }
       await copyTextToClipboard(async () => {
         const result = await getChartPermalink(
@@ -459,7 +459,7 @@ export const useExploreAdditionalActionsMenu = (
           permalinkChartState,
         );
         if (!result?.url) {
-          throw new Error('Failed to generate permalink');
+          throw new Error(t('Failed to generate permalink'));
         }
         return result.url;
       });
