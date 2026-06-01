@@ -212,3 +212,8 @@ export {
   type CodeEditorTheme,
 } from './CodeEditor';
 export { ActionButton, type ActionProps } from './ActionButton';
+export {
+  TimePicker,
+  type TimePickerProps,
+  type TimeRangePickerProps,
+} from './TimePicker';
