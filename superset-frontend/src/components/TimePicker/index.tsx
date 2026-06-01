@@ -18,9 +18,9 @@
  */
 import {
   TimePicker as AntdTimePicker,
-  TimePickerProps,
-  TimeRangePickerProps,
-} from 'antd';
+  type TimePickerProps,
+  type TimeRangePickerProps,
+} from '@superset-ui/core/components';
 
 const commonCss = { width: '100%' };
 

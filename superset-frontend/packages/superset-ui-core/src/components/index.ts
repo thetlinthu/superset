@@ -169,6 +169,12 @@ export {
   type TabsProps,
 } from './Tabs';
 
+export {
+  TimePicker,
+  type TimePickerProps,
+  type TimeRangePickerProps,
+} from './TimePicker';
+
 export { default as Tree, type TreeProps, type TreeDataNode } from './Tree';
 
 export { TreeSelect, type TreeSelectProps } from './TreeSelect';
