@@ -82,6 +82,7 @@ export {
 } from './Collapse';
 export { CronPicker, type CronError } from './CronPicker';
 export * from './DatePicker';
+export * from './TimePicker';
 export { DeleteModal, type DeleteModalProps } from './DeleteModal';
 export { Divider, type DividerProps } from './Divider';
 export { Drawer, type DrawerProps } from './Drawer';

@@ -17,17 +17,21 @@
  * under the License.
  */
 import {
-  TimePicker as AntdTimePicker,
-  TimePickerProps,
-  TimeRangePickerProps,
-} from 'antd';
+  TimePicker as CoreTimePicker,
+  TimeRangePicker as CoreTimeRangePicker,
+  type TimePickerProps,
+  type TimeRangePickerProps,
+} from '@superset-ui/core/components';
+import { css } from '@apache-superset/core/theme';
 
-const commonCss = { width: '100%' };
+const fullWidthCss = css`
+  width: 100%;
+`;
 
 export const TimePicker = (props: TimePickerProps) => (
-  <AntdTimePicker css={commonCss} {...props} />
+  <CoreTimePicker css={fullWidthCss} {...props} />
 );
 
 export const TimeRangePicker = (props: TimeRangePickerProps) => (
-  <AntdTimePicker.RangePicker css={commonCss} {...props} />
+  <CoreTimeRangePicker css={fullWidthCss} {...props} />
 );
